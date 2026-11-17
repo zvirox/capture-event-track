@@ -8,7 +8,7 @@
 
 Capture Event Track (CET) is a lightweight, open specification that describes *what happened on screen* during a video recording (cursor movement, clicks, key press classes, window and application focus, markers, and zoom hints). It is stored as a companion sidecar (`<recording-name>.cet.jsonl`) next to the video file.
 
-Designed first for **Screen Studio Pro (SSP)** and consumed by **Easy Edits Pro (EEP)**, CET is open for any recorder (e.g. OBS plugins) or video editor to implement without vendor lock-in.
+Designed first for **Screen Studio Pro (SSP)**, consumed by **Easy Edits Pro (EEP)**, and orchestrated by **Starship Control** (`Mother Ship / Starship Control`), CET is open for any recorder (e.g. OBS plugins) or video editor to implement without vendor lock-in.
 
 ---
 
@@ -16,6 +16,7 @@ Designed first for **Screen Studio Pro (SSP)** and consumed by **Easy Edits Pro 
 
 Traditional video editors and AI agents must guess user intent, clicks, and active UI elements from raw pixels using computer vision. CET replaces guessing with exact telemetry:
 
+- **Agent Orchestration via Starship Control:** Enables Starship Control's task planner to parse on-screen interaction sequences, detect idle dead-time, and automate multi-app workflows across SSP, ALP, and EEP without expensive computer-vision frame processing.
 - **Automated zooms & pans:** Zoom precisely onto clicked elements or active windows using exact pixel coordinates and recorder suggestions (`zoom_hint`).
 - **Dead-time & silence elimination:** Detect idle screen periods (no cursor motion, no key strokes, no window updates, and audio silence).
 - **Automated chaptering:** Generate chapters automatically from application switches, window title changes, and user hotkey markers (`mark`).
