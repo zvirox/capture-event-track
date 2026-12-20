@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Capture Event Track (CET) logo" width="128" height="128" />
+</p>
+
 # Capture Event Track (CET)
 
 **An open, recorder-neutral format for screen recording events.**
